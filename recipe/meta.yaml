@@ -3,7 +3,7 @@
 
 package:
   name: r-bien
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: fe2db55b76bbc3755c1dca8aeca718403cadfb455b84dab073e05176da387d20
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
